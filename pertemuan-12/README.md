@@ -18,3 +18,12 @@ Hasil pemeriksaan:
 - Status pengujian: Berhasil.
 - Temuan: Tidak ditemukan kendala, seluruh fitur berjalan sesuai fungsinya.
 - Perbaikan: Tidak ada perbaikan yang diperlukan.
+
+### A.4. Pemeriksaan Fitur Pembayaran dan Pelunasan
+Fitur pembayaran DP, verifikasi pembayaran, dan pelunasan diperiksa melalui aplikasi. Pemeriksaan
+mencakup nominal pembayaran, jenis pembayaran, status verifikasi, keterkaitan pembayaran dengan
+transaksi, perubahan status transaksi, serta penyajian informasi pembayaran.
+Hasil pemeriksaan:
+- Status pengujian: [Berhasil].
+- Temuan: [Tidak ditemukan kendala, seluruh fitur berjalan sesuai fungsinya].
+- Perbaikan: [Tidak ada perbaikan yang diperlukan].
