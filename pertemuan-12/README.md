@@ -9,3 +9,12 @@ Struktur aplikasi homemade MVC dan konfigurasi basis data MySQL telah diperiksa.
 digunakan dalam proses pengembalian meliputi `t_sewa`, `t_pilih`, `t_mobil`, `t_bayar`, `t_penyewa`,
 dan `t_kembali`.
 Pemeriksaan konfigurasi dan koneksi basis data dilakukan sebelum implementasi P12 dimulai.
+
+### A.3. Pemeriksaan Fitur Serah Terima P11
+Fitur serah terima kendaraan P11 diperiksa melalui aplikasi. Pemeriksaan mencakup daftar transaksi,
+detail transaksi, informasi penyewa dan kendaraan, proses konfirmasi, pencatatan waktu aktual
+pengambilan, perubahan status, serta pencegahan pemrosesan ulang.
+Hasil pemeriksaan:
+- Status pengujian: Berhasil.
+- Temuan: Tidak ditemukan kendala, seluruh fitur berjalan sesuai fungsinya.
+- Perbaikan: Tidak ada perbaikan yang diperlukan.
