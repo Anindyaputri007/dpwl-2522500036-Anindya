@@ -27,3 +27,10 @@ Hasil pemeriksaan:
 - Status pengujian: [Berhasil].
 - Temuan: [Tidak ditemukan kendala, seluruh fitur berjalan sesuai fungsinya].
 - Perbaikan: [Tidak ada perbaikan yang diperlukan].
+
+### A.5. Dokumentasi dan Repositori Git
+Dokumentasi P12 disiapkan pada `pertemuan-12\README.md`. Workspace `dpwl-nim\` digunakan untuk
+pengembangan aplikasi secara kumulatif, sedangkan hasil pekerjaan disimpan pada direktori
+`pertemuan-12\`.
+Pengelolaan versi dilakukan secara bertahap menggunakan Git dengan perintah `git add .`, `git commit
+-m`, dan `git push`.
