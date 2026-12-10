@@ -94,7 +94,11 @@ $jumlahKeranjang = (int) ($jumlahKeranjang ?? 0);
                 Registrasi
               </a>
             </li>
-
+              <li class="nav-item"> 
+                <a class="nav-link" href="<?= $e(site_url('penyewa/riwayat-transaksi')) ?>"> 
+                  Riwayat 
+                </a> 
+              </li> 
             <li class="nav-item">
               <a class="nav-link"
                 href="<?= $e(site_url('auth/login-penyewa')) ?>">
