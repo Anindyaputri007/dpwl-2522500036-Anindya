@@ -19,3 +19,14 @@ Hasil pemeriksaan konfigurasi dan koneksi basis data:
 - Status pemeriksaan: Berhasil, konfigurasi dan koneksi basis data berjalan dengan baik.
 - Temuan: Tidak ditemukan kendala pada struktur aplikasi maupun konfigurasi basis data.
 - Perbaikan: Tidak diperlukan perbaikan karena seluruh pemeriksaan berjalan normal. 
+
+### A.3. Pemeriksaan Fitur Pengembalian P12 
+Fitur pengembalian kendaraan P12 diperiksa melalui aplikasi. Pemeriksaan mencakup daftar transaksi, 
+detail pengembalian, informasi penyewa dan kendaraan, pembayaran pelunasan, pencatatan waktu aktual, 
+kondisi pengembalian, serta pencegahan pemrosesan pengembalian berulang. 
+Hasil pemeriksaan:
+- Status pengujian: Berhasil, fitur pengembalian kendaraan berjalan dengan baik.
+- Temuan: Tidak ditemukan kendala pada proses pengembalian kendaraan.
+- Perbaikan: Tidak diperlukan perbaikan karena seluruh fitur berjalan sesuai fungsinya.
+Data pengembalian pada tabel `t_kembali` digunakan sebagai salah satu sumber data dalam pengembangan 
+fitur denda P13. 
