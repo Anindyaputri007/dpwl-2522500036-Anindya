@@ -30,3 +30,12 @@ Hasil pemeriksaan:
 - Perbaikan: Tidak diperlukan perbaikan karena seluruh fitur berjalan sesuai fungsinya.
 Data pengembalian pada tabel `t_kembali` digunakan sebagai salah satu sumber data dalam pengembangan 
 fitur denda P13. 
+
+### A.4. Pemeriksaan Relasi Data Transaksi, Pembayaran, dan Pengembalian 
+Relasi data transaksi, kendaraan, penyewa, pembayaran, pengembalian, dan denda telah diperiksa 
+berdasarkan struktur basis data aplikasi. 
+Relasi yang digunakan: - `t_sewa` dengan `t_pilih` berdasarkan `kode_sewa`. - `t_pilih` dengan `t_mobil` berdasarkan `no_plat`. - `t_bayar` dengan transaksi berdasarkan `kode_sewa`. - `t_kembali` dengan pembayaran berdasarkan `kode_bayar`. - `t_denda` dengan pengembalian berdasarkan `kode_kembali`. - `t_sewa` dengan penyewa berdasarkan `user_plg`. 
+Hasil pemeriksaan:
+- Status pemeriksaan: Berhasil, relasi antar tabel telah diperiksa dan sesuai dengan struktur basis data aplikasi.
+- Temuan: Tidak ditemukan kendala pada relasi data transaksi, kendaraan, penyewa, pembayaran, pengembalian, dan denda.
+- Perbaikan: Tidak diperlukan perbaikan karena relasi tabel sudah sesuai dengan kebutuhan pengembangan P13.
