@@ -9,7 +9,7 @@ class Laporan_controller extends Controller
   public function __construct() 
   { 
     require_once APPPATH . 'helpers/auth_helper.php'; 
- $this->model = new Dasbor_model(); 
+$this->model = new Dasbor_model(); 
   } 
  
   public function sewa(): void 
@@ -82,5 +82,5 @@ class Laporan_controller extends Controller
     if ($tanggal === false || ($kesalahan !== false && ($kesalahan['warning_count'] > 0 || 
 $kesalahan['error_count'] > 0)) || $tanggal->format('Y-m-d') !== $nilai) return null; 
     return $tanggal; 
- } 
-} 
+  }
+}
