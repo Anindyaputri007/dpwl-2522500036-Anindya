@@ -138,3 +138,45 @@ Perubahan meliputi:
  - Mengubah label Dashboard menjadi Dasbor Analitik. - Menambahkan menu Laporan dengan submenu Laporan Sewa. - Menghubungkan submenu dengan route `admin/laporan/sewa`. - Menampilkan penanda aktif pada menu sesuai route yang sedang dibuka. - Mempertahankan menu administrasi yang telah tersedia pada P1–P13. 
  
 Navigasi menggunakan struktur menu AdminLTE 2.4.18 dan URL yang dibentuk melalui `site_url()`.
+
+### E.3. Pemeriksaan Route dan Navigasi 
+ 
+Pemeriksaan dilakukan untuk memastikan route laporan telah diarahkan ke Controller yang sesuai dan 
+navigasi P14 telah terintegrasi dengan struktur menu aplikasi. 
+ 
+Aspek pemeriksaan meliputi: 
+ 
+1. Route `admin/laporan/sewa` diarahkan ke `Laporan_controller/sewa`. 
+2. Pemanggilan URL laporan mencapai proses pada method `sewa()`. 
+3. Menu Laporan memiliki tautan menuju route `admin/laporan/sewa`. 
+4. Menu Dasbor Analitik memiliki tautan menuju route dashboard. 
+5. Route dan menu administrasi P1–P13 tetap dipertahankan. 
+
+
+### **E.3. Pemeriksaan Route dan Integrasi Menu Laporan**
+6. Pengendalian akses admin tetap mengikuti mekanisme autentikasi aplikasi. 
+ 
+Pada tahap ini, pesan View tidak ditemukan dapat diterima apabila menunjukkan bahwa Controller telah 
+mencapai proses pemanggilan View laporan. Kondisi tersebut belum menunjukkan bahwa halaman laporan 
+berhasil ditampilkan. Pengujian tampilan dilanjutkan setelah View dibuat pada tahap F.
+
+| No. | Aspek Pemeriksaan                   | Hasil Aktual                                                               | Status |
+| --- | ----------------------------------- | -------------------------------------------------------------------------- | ------ |
+| 1   | Pemetaan route laporan              | Route `admin/laporan/sewa` telah dipetakan sesuai kebutuhan P14.           | Sesuai |
+| 2   | Pemanggilan method `sewa()`         | Controller berhasil diarahkan ke method `sewa()`.                          | Sesuai |
+| 3   | Tautan menu Laporan                 | Menu Laporan dan submenu Laporan Sewa tersedia pada sidebar admin.         | Sesuai |
+| 4   | Tautan menu Dasbor Analitik         | Menu Dasbor Analitik tersedia dan mengarah ke halaman admin.               | Sesuai |
+| 5   | Keberlanjutan route dan menu P1–P13 | Route dan menu fitur P1–P13 tetap dipertahankan.                           | Sesuai |
+| 6   | Pengendalian akses admin            | Pengendalian akses tetap menggunakan mekanisme autentikasi admin aplikasi. | Sesuai |
+
+**Catatan temuan dan perbaikan:**
+
+- Tidak ditemukan kendala pada pemetaan route dan integrasi menu.
+- Tautan Dasbor Analitik dan Laporan Sewa telah disesuaikan.
+- Route dan menu P1–P13 tetap dipertahankan.
+- Pengendalian akses admin tetap mengikuti mekanisme autentikasi aplikasi.
+- Tampilan laporan akan diperiksa lebih lanjut setelah View dibuat pada tahap F.
+
+**Status Pemeriksaan E.3:** Sesuai
+
+**Catatan:** Pemeriksaan integrasi route dan menu telah sesuai. Pengujian tampilan dan isi laporan dilanjutkan pada tahap F setelah View laporan tersedia.
