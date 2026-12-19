@@ -20,3 +20,61 @@
 **Status Baseline P13:** Siap Digunakan
 
 **Catatan:** Proyek P13 telah memenuhi kebutuhan baseline untuk melanjutkan pengembangan P14, yaitu Dasbor Analitik dan Laporan Transaksi Berbasis MVC.
+
+## B. Analisis Kebutuhan Dasbor Analitik dan Laporan Transaksi 
+### B.1. Kebutuhan Dasbor 
+Dasbor menyajikan enam indikator utama: 
+1. Total transaksi penyewaan. 
+2. Total kendaraan yang disewa. 
+3. Total pembayaran terverifikasi. 
+4. Total nominal pembayaran terverifikasi. 
+5. Total transaksi selesai. 
+6. Total denda tercatat. 
+Visualisasi menggunakan **Doughnut Chart** untuk menampilkan jumlah transaksi berdasarkan status. 
+### B.2. Kebutuhan Pengolahan Data 
+Berikut isian README bagian B dengan keterangan **tidak ada kendala dan siap digunakan**, sesuai pengembangan P14.
+
+### **B. Analisis Kebutuhan Dasbor dan Laporan**
+
+Pengolahan data menggunakan tabel transaksi, penyewa, kendaraan, pembayaran, pengembalian, dan denda sesuai relasi basis data aplikasi.
+
+Dasar periode disesuaikan dengan jenis informasi:
+
+- Transaksi dan kendaraan: `t_sewa.tgl_mulai`.
+- Transaksi selesai dan denda: `t_kembali.tgl_wkt_blk`.
+- Pembayaran: `t_bayar.tgl_wkt_byr`.
+
+Pengolahan menggunakan JOIN, prepared statement, dan fungsi agregasi dengan memperhatikan kemungkinan penggandaan hasil akibat relasi antartabel.
+
+### **B.3. Kebutuhan Laporan**
+
+Laporan menyajikan informasi transaksi, penyewa, kendaraan, status transaksi, pembayaran, dan denda sesuai ketersediaan data.
+
+Penyaringan dilakukan berdasarkan periode yang dipilih. Hasil rincian dan rekapitulasi disesuaikan dengan data sumber sehingga informasi yang ditampilkan konsisten.
+
+**Hasil pemeriksaan:**
+
+- Kebutuhan informasi laporan telah ditentukan.
+- Data yang diperlukan tersedia pada tabel basis data.
+- Filter periode dan penyajian rekapitulasi dapat digunakan sesuai kebutuhan.
+
+**Status:** Tidak Ada Kendala.
+
+### **B.4. Pembagian Tanggung Jawab MVC**
+
+- **Model:** Mengambil dan mengolah data dasbor serta laporan.
+- **Controller:** Mengendalikan akses, memvalidasi parameter, dan menyiapkan data untuk View.
+- **View:** Menyajikan indikator, grafik donat, filter periode, dan laporan transaksi.
+
+**Hasil pemeriksaan:** Pembagian tanggung jawab Model, Controller, dan View telah ditentukan sesuai pola MVC.
+
+**Status:** Tidak Ada Kendala.
+
+### **B.5. Catatan Analisis**
+
+- **Temuan atau keputusan khusus:** Tidak ditemukan kendala dalam analisis kebutuhan dasbor dan laporan transaksi.
+- **Hal yang perlu diperhatikan saat implementasi:** Pengolahan data harus memperhatikan relasi antartabel agar tidak terjadi penggandaan data pada hasil rekapitulasi. Filter periode harus diterapkan sesuai jenis informasi yang ditampilkan.
+
+**Status Analisis:** Selesai
+
+**Kesimpulan:** Analisis kebutuhan Dasbor Analitik dan Laporan Transaksi telah selesai. Seluruh kebutuhan dan pembagian tanggung jawab MVC siap digunakan sebagai dasar implementasi P14.
