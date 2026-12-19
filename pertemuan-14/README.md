@@ -180,3 +180,28 @@ berhasil ditampilkan. Pengujian tampilan dilanjutkan setelah View dibuat pada ta
 **Status Pemeriksaan E.3:** Sesuai
 
 **Catatan:** Pemeriksaan integrasi route dan menu telah sesuai. Pengujian tampilan dan isi laporan dilanjutkan pada tahap F setelah View laporan tersedia.
+
+### **F.1. Pengembangan View Dasbor Admin**
+
+View dasbor admin dikembangkan pada `application/views/admin/index.php`.
+
+Hasil implementasi meliputi:
+
+1. Enam indikator utama dasbor.
+2. Filter periode berdasarkan tanggal mulai dan tanggal selesai.
+3. Informasi periode yang dipilih.
+4. Satu grafik Doughnut berdasarkan status transaksi.
+5. Keterangan status dan jumlah transaksi.
+6. Integrasi Chart.js menggunakan aset lokal AdminLTE 2.4.18.
+7. Penanganan kondisi data kosong.
+
+**Catatan temuan dan perbaikan:**
+
+- View dasbor admin telah disesuaikan dengan kebutuhan P14.
+- Integrasi template AdminLTE tetap dipertahankan.
+- Tidak ditemukan kendala pada penyesuaian struktur View.
+- Data indikator dan grafik mengikuti hasil pengolahan dari Model dan Controller.
+
+**Status Implementasi:** Selesai
+
+*Catatan: Gunakan status Selesai apabila kode sudah disimpan dan halaman Dasbor Analitik berhasil diuji.*

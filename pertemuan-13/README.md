@@ -242,29 +242,4 @@ Rincian pembayaran, pengembalian, dan denda ditampilkan menggunakan komponen Boo
 Informasi internal pengembalian (`ket_blk`) tidak ditampilkan kepada penyewa. 
 **Verifikasi:** - View dapat diakses melalui route `penyewa/riwayat-transaksi`. - Daftar transaksi dan rincian datanya ditampilkan sesuai hasil query. - Kondisi tanpa transaksi menampilkan pesan yang sesuai. - Seluruh status transaksi dapat ditampilkan. - Informasi khusus admin tidak ditampilkan pada halaman penyewa
 
-Berikut isian README tahap F.1. Saya buat singkat dan sesuai format dokumentasi P14.
 
-### **F.1. Pengembangan View Dasbor Admin**
-
-View dasbor admin dikembangkan pada `application/views/admin/index.php`.
-
-Hasil implementasi meliputi:
-
-1. Enam indikator utama dasbor.
-2. Filter periode berdasarkan tanggal mulai dan tanggal selesai.
-3. Informasi periode yang dipilih.
-4. Satu grafik Doughnut berdasarkan status transaksi.
-5. Keterangan status dan jumlah transaksi.
-6. Integrasi Chart.js menggunakan aset lokal AdminLTE 2.4.18.
-7. Penanganan kondisi data kosong.
-
-**Catatan temuan dan perbaikan:**
-
-- View dasbor admin telah disesuaikan dengan kebutuhan P14.
-- Integrasi template AdminLTE tetap dipertahankan.
-- Tidak ditemukan kendala pada penyesuaian struktur View.
-- Data indikator dan grafik mengikuti hasil pengolahan dari Model dan Controller.
-
-**Status Implementasi:** Selesai
-
-*Catatan: Gunakan status Selesai apabila kode sudah disimpan dan halaman Dasbor Analitik berhasil diuji.*
