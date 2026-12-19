@@ -230,3 +230,26 @@ Hasil implementasi meliputi:
 **Status Implementasi:** Selesai
 
 *Catatan: Status Selesai digunakan setelah halaman Laporan Sewa berhasil diuji.*
+
+Berikut F.3 yang sudah dilengkapi seluruhnya berdasarkan hasil pengujian yang telah kamu konfirmasi.
+
+### **F.3. Pengujian View Dasbor dan Laporan Sewa**
+
+| No. | Skenario                                        | Hasil Aktual                                                                                                                                | Status   |
+| --- | ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1   | Menampilkan dasbor analitik                     | Halaman dasbor analitik berhasil ditampilkan dengan enam indikator ringkasan transaksi.                                                     | Berhasil |
+| 2   | Filter periode dasbor                           | Indikator dan grafik berhasil berubah sesuai periode tanggal yang dipilih.                                                                  | Berhasil |
+| 3   | Menampilkan grafik transaksi berdasarkan status | Grafik Doughnut berhasil menampilkan data transaksi berdasarkan status beserta keterangannya.                                               | Berhasil |
+| 4   | Menampilkan halaman Laporan Sewa                | Halaman Laporan Sewa berhasil dibuka dan menampilkan filter periode, ringkasan, serta tabel laporan.                                        | Berhasil |
+| 5   | Filter periode laporan                          | Data laporan berhasil ditampilkan sesuai tanggal mulai dan tanggal selesai yang dipilih.                                                    | Berhasil |
+| 6   | Menampilkan ringkasan pembayaran dan denda      | Total pembayaran valid dan total denda berhasil ditampilkan sesuai data transaksi.                                                          | Berhasil |
+| 7   | Menampilkan tabel laporan transaksi             | Tabel berhasil menampilkan rincian transaksi, identitas penyewa, periode sewa, jumlah kendaraan, status, pembayaran valid, dan total denda. | Berhasil |
+| 8   | Pengujian regresi menu dan fitur P1–P13         | Menu dan fitur sebelumnya tetap dapat diakses dan berjalan tanpa error setelah penambahan modul P14.                                        | Berhasil |
+
+**Catatan pengujian:**
+
+- **Tanggal pengujian:** 19 Desember 2026.
+- **Data uji:** Data transaksi penyewaan dengan periode yang memiliki transaksi dan periode tanpa transaksi.
+- **Temuan:** Seluruh skenario pengujian dasbor analitik, filter periode, grafik transaksi, Laporan Sewa, ringkasan pembayaran dan denda, tabel laporan, serta pengujian regresi menu dan fitur P1–P13 berjalan sesuai hasil yang diharapkan.
+- **Perbaikan:** Tidak ada perbaikan yang diperlukan berdasarkan hasil pengujian.
+
