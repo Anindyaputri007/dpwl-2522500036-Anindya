@@ -224,3 +224,59 @@ Perapian garis tabel dilakukan melalui CSS dengan mengatur border, padding, dan 
 ### F.4. Kesimpulan
 
 View laporan dan keluaran cetak telah berhasil menyajikan data berdasarkan periode yang dipilih dengan rekapitulasi dan rincian transaksi yang konsisten. Seluruh skenario pengujian berhasil dilakukan.
+
+## Penguatan Arsitektur MVC
+## G. Pemahaman Arsitektur Homemade MVC
+
+### G.1. Alur Pemrosesan Aplikasi
+
+Alur pemrosesan permintaan aplikasi dimulai ketika pengguna mengakses URL melalui browser.
+
+1. **Front Controller (`index.php`)** menerima seluruh permintaan yang masuk ke aplikasi.
+2. **Router (`application/config/routes.php`)** menentukan controller dan method berdasarkan route yang diakses.
+3. **Controller** menerima permintaan, melakukan pemeriksaan akses dan metode HTTP, serta mengatur proses aplikasi.
+4. **Model** menjalankan proses pengambilan, pengolahan, dan penyimpanan data menggunakan query basis data.
+5. **Basis Data MySQL** menyimpan data transaksi, penyewa, kendaraan, pembayaran, pengembalian, dan denda.
+6. **View** menampilkan hasil pemrosesan data kepada pengguna melalui halaman aplikasi.
+
+Pada fitur P15, alur tersebut diterapkan pada proses penampilan laporan transaksi dan keluaran cetak laporan.
+
+### G.2. Pemisahan Tanggung Jawab
+
+Pemisahan tanggung jawab komponen Homemade MVC berdasarkan implementasi aplikasi:
+
+1. **Front Controller**  
+   Berkas `index.php` menjadi pintu masuk utama aplikasi, memuat konfigurasi, helper, dan komponen inti sebelum permintaan diproses.
+
+2. **Router**  
+   Berkas `application/config/routes.php` mengatur pemetaan URL ke controller dan method yang sesuai.
+
+3. **Controller**  
+   Bertanggung jawab menangani permintaan pengguna, melakukan validasi dan pemeriksaan akses, memanggil model, serta menentukan view yang ditampilkan.
+
+4. **Model**  
+   Bertanggung jawab mengelola proses pengolahan data dan komunikasi dengan basis data menggunakan query MySQLi.
+
+5. **View**  
+   Bertanggung jawab menampilkan data dan antarmuka aplikasi. Pada P15, view digunakan untuk menampilkan laporan transaksi dan keluaran cetak laporan.
+
+### G.3. Pemetaan Homemade MVC dengan Framework Web
+
+Pemetaan komponen Homemade MVC dengan CodeIgniter 3 secara konseptual:
+
+| Komponen Homemade MVC | Padanan CodeIgniter 3 | Fungsi |
+|---|---|---|
+| `index.php` | `index.php` | Titik masuk aplikasi |
+| Router (`routes.php`) | `application/config/routes.php` | Mengatur pemetaan URL |
+| Controller | `application/controllers/` | Menangani permintaan aplikasi |
+| Model | `application/models/` | Mengelola data dan basis data |
+| View | `application/views/` | Menampilkan antarmuka aplikasi |
+| Konfigurasi aplikasi | `application/config/` | Mengatur konfigurasi aplikasi |
+
+Pemetaan tersebut menunjukkan bahwa Homemade MVC memiliki konsep dasar yang serupa dengan CodeIgniter 3, meskipun implementasi dan fasilitas internalnya berbeda.
+
+### G.4. Kesimpulan
+
+Melalui pengembangan P15, pemahaman mengenai arsitektur Homemade MVC semakin diperkuat, terutama mengenai alur pemrosesan permintaan dan pemisahan tanggung jawab antara Front Controller, Router, Controller, Model, dan View.
+
+Pemahaman tersebut menjadi dasar untuk mempelajari framework web seperti CodeIgniter 3 karena memiliki konsep arsitektur MVC yang serupa, tetapi menyediakan struktur dan fasilitas pengembangan yang lebih terorganisasi.
