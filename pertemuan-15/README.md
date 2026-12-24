@@ -202,3 +202,25 @@ Berikut isian E.3 berdasarkan hasil pengujian navigasi dan fitur sebelumnya. Unt
 
 Status Pemeriksaan E.3: Sesuai
 
+### F.3. Hasil Pengujian
+
+Pengujian dilakukan melalui halaman Laporan Sewa dan halaman keluaran cetak.
+
+| No. | Skenario | Hasil Aktual | Status |
+|---|---|---|---|
+| 1 | Tombol Cetak Laporan | Berhasil membuka halaman keluaran cetak pada tab baru. | Berhasil |
+| 2 | Penerusan parameter periode | Tanggal mulai dan tanggal selesai diteruskan sesuai filter laporan. | Berhasil |
+| 3 | Kesesuaian rekapitulasi | Total pembayaran sewa valid, total denda, dan jumlah transaksi ditampilkan sesuai data laporan. | Berhasil |
+| 4 | Kesesuaian rincian transaksi | Rincian transaksi ditampilkan sesuai periode yang dipilih. | Berhasil |
+| 5 | Penanganan data kosong | Pesan informasi ditampilkan ketika tidak terdapat transaksi pada periode yang dipilih. | Berhasil |
+| 6 | Tampilan pratinjau cetak | Tampilan keluaran cetak berhasil ditampilkan dengan tata letak dan garis tabel yang rapi. | Berhasil |
+| 7 | Penyimpanan PDF | Laporan berhasil disimpan dalam format PDF melalui fasilitas pencetakan browser. | Berhasil |
+| 8 | Pengendalian akses route cetak | Route cetak mengikuti pengendalian akses admin. | Berhasil |
+
+Temuan atau perbaikan:
+
+Perapian garis tabel dilakukan melalui CSS dengan mengatur border, padding, dan posisi isi sel. Seluruh skenario pengujian berhasil dan tidak ditemukan kendala.
+
+### F.4. Kesimpulan
+
+View laporan dan keluaran cetak telah berhasil menyajikan data berdasarkan periode yang dipilih dengan rekapitulasi dan rincian transaksi yang konsisten. Seluruh skenario pengujian berhasil dilakukan.
