@@ -122,3 +122,60 @@ Berarti bagian C.3 dapat diisi seperti berikut:
 ### C.4. Kesimpulan
 Model laporan Sewa dapat digunakan kembali untuk menyediakan data pada halaman laporan dan keluaran cetak.
 
+## **D. Pengembangan Controller Laporan dan Keluaran Cetak**
+
+### **D.1. Berkas dan Method**
+
+Berkas yang dikembangkan:
+
+`application/controllers/Laporan_controller.php`
+
+Method yang digunakan:
+
+- `sewa()` untuk menampilkan halaman laporan.
+- `cetakSewa()` untuk menampilkan keluaran siap cetak.
+- `ambilDataLaporanSewa()` untuk menyiapkan filter, data, dan rekapitulasi.
+- `validasiTanggal()` untuk memvalidasi parameter tanggal.
+- `wajibMetode()` untuk membatasi metode HTTP.
+
+### **D.2. Pengendalian Permintaan**
+
+Controller menerapkan:
+
+- Pemeriksaan hak akses admin.
+- Pembatasan metode HTTP GET.
+- Validasi format dan validitas tanggal.
+- Pemeriksaan urutan tanggal mulai dan tanggal selesai.
+- Penanganan kesalahan pengambilan data laporan.
+
+### **D.3. Pengolahan dan Penyajian Data**
+
+Data laporan diperoleh melalui:
+
+`Dasbor_model::getLaporanTransaksi()`
+
+Rekapitulasi yang disiapkan Controller meliputi:
+
+- Total pembayaran sewa.
+- Total denda.
+
+Data yang sama digunakan untuk halaman laporan dan keluaran cetak.
+
+### **D.4. Hasil Pengujian**
+
+| Pengujian                          | Hasil    |
+| ---------------------------------- | -------- |
+| Halaman Laporan Sewa               | Berhasil |
+| Filter periode                     | Berhasil |
+| Validasi tanggal                   | Berhasil |
+| Periode tanpa transaksi            | Berhasil |
+| Pengendalian akses halaman laporan | Berhasil |
+| Kesesuaian data dan rekapitulasi   | Berhasil |
+
+**Temuan atau perbaikan:**
+
+Tidak ditemukan kendala selama pengujian. Seluruh pengujian berjalan sesuai hasil yang diharapkan.
+
+### **D.5. Kesimpulan**
+
+Controller telah berhasil mengelola permintaan laporan dan keluaran cetak dengan menggunakan sumber data serta parameter periode yang sama. Validasi tanggal, pengendalian akses, pengolahan data, dan rekapitulasi berjalan sesuai hasil pengujian.
