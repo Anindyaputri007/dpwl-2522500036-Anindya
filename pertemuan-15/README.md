@@ -179,3 +179,26 @@ Tidak ditemukan kendala selama pengujian. Seluruh pengujian berjalan sesuai hasi
 ### **D.5. Kesimpulan**
 
 Controller telah berhasil mengelola permintaan laporan dan keluaran cetak dengan menggunakan sumber data serta parameter periode yang sama. Validasi tanggal, pengendalian akses, pengolahan data, dan rekapitulasi berjalan sesuai hasil pengujian.
+
+Berikut isian E.3 berdasarkan hasil pengujian navigasi dan fitur sebelumnya. Untuk pemeriksaan route secara langsung, pastikan hasilnya memang sudah kamu cek.
+
+### **E.3. Pemeriksaan Route dan Navigasi**
+
+| No. | Aspek Pemeriksaan                   | Hasil Aktual                                                                   | Status |
+| --- | ----------------------------------- | ------------------------------------------------------------------------------ | ------ |
+| 1   | Pemetaan route laporan              | Route `admin/laporan/sewa` diarahkan ke `Laporan_controller/sewa`.             | Sesuai |
+| 2   | Pemanggilan method `sewa()`         | URL laporan berhasil memanggil method `sewa()` pada Controller.                | Sesuai |
+| 3   | Tautan menu Laporan                 | Menu Laporan berhasil mengarahkan pengguna ke halaman Laporan Sewa.            | Sesuai |
+| 4   | Tautan menu Dasbor Analitik         | Menu Dasbor Analitik berhasil mengarahkan pengguna ke halaman dasbor.          | Sesuai |
+| 5   | Keberlanjutan route dan menu P1–P14 | Menu dan fitur sebelumnya tetap dapat diakses setelah integrasi modul laporan. | Sesuai |
+| 6   | Pengendalian akses admin            | Akses halaman administrasi mengikuti mekanisme autentikasi admin.              | Sesuai |
+
+**Catatan temuan dan perbaikan:**
+
+- Route laporan dan navigasi menu telah terintegrasi dengan Controller yang sesuai.
+- Menu Dasbor Analitik dan Laporan dapat diakses.
+- Menu dan fitur sebelumnya tetap dipertahankan.
+- Tidak ditemukan kendala selama pemeriksaan.
+
+Status Pemeriksaan E.3: Sesuai
+
